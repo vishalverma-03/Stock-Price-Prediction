@@ -1,12 +1,9 @@
 import React from 'react'
-import Header from './Header'
-import Footer from './Footer'
 import Button from './Button'
 
 function Main() {
   return (
      <>
-    <Header />
     <div className="container">
         <div className='p-5 text-center bg-light-dark rounded'>
             <h1 className='text-light'>Stock Prediction App</h1>
@@ -14,8 +11,6 @@ function Main() {
             <Button text="Login" class="btn-outline-info" />
         </div>
     </div>
-    
-    <Footer />
     </>
   )
 }
